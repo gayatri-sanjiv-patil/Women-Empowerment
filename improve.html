@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Women Safety Empowerment Dashboard</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Segoe UI', sans-serif;
+
+      background-color: #000;
+
+      margin: 0;
+
+      padding: 30px;
+
+      color: #fff;
+
+    }
+
+
+
+    .container {
+
+      max-width: 1200px;
+
+      margin: auto;
+
+      background: #1a1a1a;
+
+      border-radius: 20px;
+
+      box-shadow: 0 0 25px #ff1493;
+
+      padding: 30px;
+
+      border: 2px solid #6f42c1;
+
+    }
+
+
+
+    .graph-title-button {
+
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+
+      border: none;
+
+      color: white;
+
+      font-size: 20px;
+
+      font-weight: bold;
+
+      padding: 15px 25px;
+
+      border-radius: 12px;
+
+      text-align: center;
+
+      width: 100%;
+
+      box-shadow: 0 0 30px #ff66ccaa;
+
+      margin-bottom: 25px;
+
+    }
+
+
+
+    .chart-container {
+
+      margin-bottom: 40px;
+
+    }
+
+
+
+    .chart {
+
+      position: relative;
+
+      width: 100%;
+
+      height: 350px;
+
+      border-left: 2px solid #fff;
+
+      border-bottom: 2px solid #fff;
+
+    }
+
+
+
+    svg {
+
+      width: 100%;
+
+      height: 100%;
+
+    }
+
+
+
+    path {
+
+      fill: none;
+
+      stroke: #00ccff;
+
+      stroke-width: 2.5;
+
+      stroke-dasharray: 1000;
+
+      stroke-dashoffset: 1000;
+
+      animation: draw 2s forwards;
+
+    }
+
+
+
+    @keyframes draw {
+
+      to { stroke-dashoffset: 0; }
+
+    }
+
+
+
+    .dot {
+
+      fill: #ff0066;
+
+      animation: fadeIn 1s forwards;
+
+    }
+
+
+
+    .value-label {
+
+      font-size: 12px;
+
+      fill: #fff;
+
+      opacity: 0;
+
+      animation: fadeIn 1s forwards;
+
+    }
+
+
+
+    @keyframes fadeIn {
+
+      to { opacity: 1; }
+
+    }
+
+
+
+    .labels {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      margin-top: 15px;
+
+      font-weight: bold;
+
+      color: #ff66cc;
+
+      padding: 0 10px;
+
+    }
+
+
+
+    .info-box {
+
+      background: #2a2a2a;
+
+      padding: 20px;
+
+      border-radius: 12px;
+
+      margin-bottom: 40px;
+
+      border: 1px solid #ff66cc88;
+
+      box-shadow: 0 0 20px #ff66cc55;
+
+    }
+
+
+
+    .info-box h3 {
+
+      color: #ff66cc;
+
+    }
+
+
+
+    .bar-chart-title {
+
+      font-size: 20px;
+
+      margin-bottom: 20px;
+
+      color: #ff66cc;
+
+    }
+
+
+
+    #stateSelect {
+
+      padding: 10px;
+
+      border-radius: 10px;
+
+      border: none;
+
+      background: #222;
+
+      color: #fff;
+
+      margin-bottom: 20px;
+
+      font-size: 16px;
+
+      box-shadow: 0 0 10px #ff66cc55;
+
+    }
+
+
+
+    rect {
+
+      transition: all 0.5s ease-in-out;
+
+    }
+
+     .btn{
+
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+
+      color: white;
+
+      border: none;
+
+      padding: 12px 20px;
+
+      margin-top: 20px;
+
+      border-radius: 30px;
+
+      cursor: pointer;
+
+      width: 60%;
+
+      font-weight: bold;
+
+      font-size: 16px;
+
+      box-shadow: 0 0 15px #ff66cc;
+
+      transition: all 0.3s ease;
+
+      margin-left: 270px;
+
+    }
+
+
+
+    .btn:hover {
+
+      background: white;
+
+      color: #0a0a0a;
+
+      box-shadow: 0 0 25px #9966ff;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <div class="container">
+
+    <!-- Line Graph Title -->
+
+    <button class="graph-title-button">
+
+      Violence Against Women Increased by 12.9% from 2018 to 2022 in India
+
+    </button>
+
+
+
+    <!-- Line Graph -->
+
+    <div class="chart-container">
+
+      <div class="chart">
+
+        <svg viewBox="0 0 500 300" preserveAspectRatio="none">
+
+          <path d="M10,135 L150,110 L250,150 L350,90 L450,75" />
+
+          <circle class="dot" cx="10" cy="135" r="5" />
+
+          <circle class="dot" cx="150" cy="110" r="5" />
+
+          <circle class="dot" cx="250" cy="150" r="5" />
+
+          <circle class="dot" cx="350" cy="90" r="5" />
+
+          <circle class="dot" cx="450" cy="75" r="5" />
+
+          <text class="value-label" x="10" y="125" text-anchor="middle">58.8</text>
+
+          <text class="value-label" x="150" y="100" text-anchor="middle">62.4</text>
+
+          <text class="value-label" x="250" y="140" text-anchor="middle">56.5</text>
+
+          <text class="value-label" x="350" y="80" text-anchor="middle">64.5</text>
+
+          <text class="value-label" x="450" y="65" text-anchor="middle">66.4</text>
+
+        </svg>
+
+      </div>
+
+      <div class="labels">
+
+        <span>2018</span>
+
+        <span>2019</span>
+
+        <span>2020</span>
+
+        <span>2021</span>
+
+        <span>2022</span>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- Information Box -->
+
+    <div class="info-box">
+
+      <h3>How Women Empowerment Can Reduce Violence</h3>
+
+      <ul>
+
+        <li>💼 Providing better education and employment opportunities</li>
+
+        <li>📢 Promoting awareness of women's rights</li>
+
+        <li>👮‍♀ Strengthening legal support and police response</li>
+
+        <li>🧠 Mental health support and community programs</li>
+
+        <li>👩‍⚖ Increasing women participation in politics and leadership roles</li>
+
+      </ul>
+
+    </div>
+
+
+
+    <!-- Bar Chart Section -->
+
+    <div class="bar-chart-title">📊 State-Wise Violence Reports</div>
+
+    <select id="stateSelect" onchange="updateBarGraph()">
+
+      <option value="andhrapradesh">Andhra Pradesh</option>
+
+      <option value="bihar">Bihar</option>
+
+      <option value="delhi">Delhi</option>
+
+      <option value="gujarat">Gujarat</option>
+
+      <option value="haryana">Haryana</option>
+
+      <option value="karnataka">Karnataka</option>
+
+      <option value="kerala">Kerala</option>
+
+      <option value="maharashtra">Maharashtra</option>
+
+      <option value="madhyapradesh">Madhya Pradesh</option>
+
+      <option value="odisha">Odisha</option>
+
+      <option value="punjab">Punjab</option>
+
+      <option value="rajasthan">Rajasthan</option>
+
+      <option value="tamilnadu">Tamil Nadu</option>
+
+      <option value="telangana">Telangana</option>
+
+      <option value="uttarpradesh">Uttar Pradesh</option>
+
+      <option value="westbengal">West Bengal</option>
+
+    </select>
+
+
+
+    <div id="barGraph" style="margin-top: 10px;">
+
+      <svg width="100%" height="300px" viewBox="0 0 500 300" preserveAspectRatio="none">
+
+        <!-- Bars will be dynamically added -->
+
+      </svg>
+
+    </div>
+
+  </div>
+
+  <form action="user_dashboard.html">
+
+    <button class="btn">Back to Dashboard</button>
+
+  </form>
+
+
+
+  <script>
+
+    const data = {
+
+      andhrapradesh: [3200, 3400, 3600, 3800, 4000],
+
+      bihar: [4000, 4200, 4400, 4700, 5000],
+
+      delhi: [3100, 3300, 3400, 3600, 3800],
+
+      gujarat: [3700, 3900, 4100, 4300, 4500],
+
+      haryana: [3500, 3700, 3900, 4200, 4500],
+
+      karnataka: [4200, 4400, 4600, 4800, 5000],
+
+      kerala: [2500, 2700, 2900, 3100, 3300],
+
+      maharashtra: [4800, 5100, 5300, 5500, 5900],
+
+      madhyapradesh: [5500, 5800, 6100, 6400, 6700],
+
+      odisha: [3000, 3200, 3400, 3600, 3900],
+
+      punjab: [2900, 3100, 3300, 3500, 3700],
+
+      rajasthan: [6900, 7200, 7400, 7700, 8000],
+
+      tamilnadu: [3800, 4000, 4200, 4400, 4700],
+
+      telangana: [3100, 3300, 3500, 3700, 3900],
+
+      uttarpradesh: [7600, 8000, 8200, 8500, 8900],
+
+      westbengal: [5000, 5300, 5600, 5900, 6200],
+
+    };
+
+
+
+    const years = ["2018", "2019", "2020", "2021", "2022"];
+
+
+
+    function updateBarGraph() {
+
+      const state = document.getElementById("stateSelect").value;
+
+      const values = data[state];
+
+      const max = Math.max(...values);
+
+      const svg = document.querySelector("#barGraph svg");
+
+
+
+      svg.innerHTML = `
+
+        <defs>
+
+          <linearGradient id="barGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+
+            <stop offset="0%" style="stop-color:#ff66cc; stop-opacity:1" />
+
+            <stop offset="100%" style="stop-color:#9933ff; stop-opacity:1" />
+
+          </linearGradient>
+
+          <filter id="glow">
+
+            <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ff66cc"/>
+
+          </filter>
+
+        </defs>
+
+      `;
+
+
+
+      for (let i = 0; i < values.length; i++) {
+
+        let height = (values[i] / max) * 200;
+
+        let x = 60 + i * 80;
+
+        let y = 280 - height;
+
+
+
+        svg.innerHTML += `
+
+          <rect x="${x}" y="${y}" width="40" height="${height}" fill="url(#barGradient)" rx="8" ry="8" filter="url(#glow)">
+
+            <animate attributeName="height" from="0" to="${height}" dur="1s" fill="freeze" />
+
+            <animate attributeName="y" from="280" to="${y}" dur="1s" fill="freeze" />
+
+          </rect>
+
+          <text x="${x + 20}" y="295" font-size="14" fill="#fff" text-anchor="middle">${years[i]}</text>
+
+          <text x="${x + 20}" y="${y - 10}" font-size="12" fill="#ffffffdd" text-anchor="middle">${values[i]}</text>
+
+        `;
+
+      }
+
+    }
+
+
+
+    // Initialize with default state
+
+    updateBarGraph();
+
+  </script>
+
+  
+
+
+
+</body>
+
+</html>

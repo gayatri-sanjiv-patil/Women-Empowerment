@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Join Our Committee</title>
+  <style>
+    body {
+      background: #0d0d0d;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      color: white;
+    }
+
+    .form-container {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #ff33cc;
+      width: 350px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #cc66ff;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      color: #ff66cc;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      background: #2b2b2b;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 14px;
+      transition: 0.2s ease;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      box-shadow: 0 0 8px #ff33cc;
+    }
+
+    button {
+            background: linear-gradient(90deg, #9966ff, #ff66cc);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 0 15px #ff66cc;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background: white;
+            color: black;
+        }
+
+    .message-box {
+      background: #1a1a1a;
+      padding: 15px 20px;
+      margin-top: 20px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 15px;
+      box-shadow: 0 0 15px #ff33cc88;
+      border: 1px solid #ff33cc;
+      transition: 0.3s ease-in-out;
+    }
+
+    .message-box.success {
+      border-color: #66ffcc;
+      box-shadow: 0 0 20px #66ffccaa;
+      color: #66ffcc;
+    }
+
+    .message-box.error {
+      border-color: #ff3366;
+      box-shadow: 0 0 20px #ff3366aa;
+      color: #ff3366;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Join Our Committee</h2>
+    <form action="committee.jsp" method="post">
+  <label>Full Name</label>
+  <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+  <label>Email Address</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+  <label>Phone Number</label>
+  <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+  <label>Why do you want to join?</label>
+  <textarea id="reason" name="reason" rows="3" placeholder="Tell us in short" required></textarea>
+
+  <label>Preferred Role</label>
+  <select id="role" name="role">
+    <option value="Member">Member</option>
+    <option value="Coordinator">Coordinator</option>
+    <option value="Volunteer">Volunteer</option>
+  </select>
+
+  <button type="submit">Submit</button>
+</form>
+
+<form action="user_dashboard.html" method="post">
+  <button type="submit">Back to Dashboard</button>
+</form>
+</div>
+
+
+</body>
+</html>

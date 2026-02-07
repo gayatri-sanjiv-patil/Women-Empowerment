@@ -1,0 +1,169 @@
+<html>
+<head>
+  <title>Action for Violence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 180vh;
+    }
+
+    .signup-box {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px #ff66cc;
+      text-align: center;
+      width: 650px;
+      border: 2px solid;
+      border-image: linear-gradient(90deg, #ff66cc, #9966ff, #ff66cc) 1;
+    }
+
+    .signup-box img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      box-shadow: 0 0 15px #9966ff;
+    }
+
+    .signup-box h2 {
+      font-size: 26px;
+      background: linear-gradient(90deg, #ff66cc, #9966ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+      animation: glow-text 3s ease-in-out infinite;
+    }
+
+    .signup-box p {
+      margin-bottom: 30px;
+      color: #ffcce6;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 12px #9966ff66;
+    }
+
+    section h3 {
+      color: #ff66cc;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      color: #fff;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: transparent;
+      color: white;
+      padding: 10px 20px;
+      border: 2px solid #ff66cc;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 12px #ff66cc;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #ff66cc;
+      color: black;
+      box-shadow: 0 0 20px #ff66cc;
+    }
+
+    .signup-box input[type="submit"],
+    .signup-box .login-btn {
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: bold;
+      font-size: 16px;
+      box-shadow: 0 0 15px #ff66cc;
+      transition: all 0.3s ease;
+    }
+
+    .signup-box input[type="submit"]:hover,
+    .signup-box .login-btn:hover {
+      background: white;
+      color: #0a0a0a;
+      box-shadow: 0 0 25px #9966ff;
+    }
+
+    footer {
+      margin-top: 30px;
+      color: #ff99cc;
+      font-size: 14px;
+      padding: 10px;
+      border-top: 1px solid #9966ff;
+    }
+
+    @keyframes glow-text {
+      0% { text-shadow: 0 0 10px #ff66cc; }
+      50% { text-shadow: 0 0 20px #9966ff; }
+      100% { text-shadow: 0 0 10px #ff66cc; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="signup-box">
+    <img src="women.png" alt="Empowerment Image">
+    <h2>Take Action Against Violence</h2>
+    <p>Empowering Women, Empowering India</p>
+
+    <section class="report-violence">
+      <form action="complaint.html" method="post">
+        <h3>Report Violence</h3>
+        <p>Call the National Women's Helpline at 181 or your local police station to report violence.</p>
+        <button type="submit">Report Now</button>
+      </form>
+    </section>
+
+    <section class="support-survivors">
+      <form action="support.html" method="post">
+        <h3>Support Survivors</h3>
+        <p>Donate to organizations that provide services to survivors or volunteer your time.</p>
+        <button type="submit">Support Now</button>
+      </form>
+    </section>
+
+    <section class="educate-yourself">
+      <form action="learnmore.html">
+        <h3>Educate Yourself</h3>
+        <p>Learn about the laws and resources available to support women's rights.</p>
+        <button type="submit">Learn More</button>
+      </form>
+    </section>
+    <footer>
+      &copy; 2025 Take Action Against Violence
+    </footer>
+
+    <form action="user_dashboard.html">
+      <input type="submit" class="login-btn" value="Back to Dashboard">
+    </form>
+  </div>
+
+</body>
+</html>

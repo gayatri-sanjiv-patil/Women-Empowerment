@@ -1,0 +1,166 @@
+<html>
+<head>
+  <title>Introduction page</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      margin: 0;
+      padding: 0;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 250vh;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      width: 80%;
+      max-width: 900px;
+      border: 2px solid #ff69b4;
+      box-shadow: 0 0 25px #ff33cc, 0 0 40px #ff99cc inset;
+      text-align: center;
+      animation: pulseBorder 3s infinite ease-in-out;
+    }
+
+    @keyframes pulseBorder {
+      0% { box-shadow: 0 0 20px #ff33cc, 0 0 30px #ff99cc inset; }
+      50% { box-shadow: 0 0 30px #ff33cc, 0 0 50px #ff99cc inset; }
+      100% { box-shadow: 0 0 20px #ff33cc, 0 0 30px #ff99cc inset; }
+    }
+
+    h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+        background: linear-gradient(to right, #d63384, #6f42c1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    h3 {
+      color: #ff66b2;
+      margin-top: 40px;
+      font-size: 22px;
+    }
+
+   p, li {
+      color: #f5f5f5;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+   ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "✦";
+      color: #ff66cc;
+      margin-right: 10px;
+    }
+
+    b {
+      color: #ff99cc;
+      display: block;
+      margin: 25px 0 10px;
+      font-size: 18px;
+    }
+
+    hr {
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, #ff33cc, #ff99cc);
+      margin: 40px 0;
+    }
+
+    input[type="submit"] {
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+              color: white;
+              border: none;
+              padding: 12px 20px;
+              margin-top: 20px;
+              border-radius: 30px;
+              cursor: pointer;
+              width: 60%;
+              font-weight: bold;
+              font-size: 16px;
+              box-shadow: 0 0 15px #ff66cc;
+              transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background: white;
+            color: black;
+            box-shadow: 0 0 20px #ff69b4;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Empowering Women, Enriching Lives</h2>
+    <hr>
+
+    <h3>Tagline:</h3>
+    <p>"Unlocking the Potential of Women Everywhere"</p>
+
+    <hr>
+
+    <h3>Introduction:</h3>
+    <p>
+      Welcome to <b>Women Empowerment</b>, a platform dedicated to empowering women and promoting gender equality.
+      We believe that women are the backbone of society, and it's time to unlock their full potential.
+    </p>
+    <p>
+      Our mission is to provide a supportive community, resources, and opportunities for women to thrive.
+      We aim to break down barriers, challenge stereotypes, and promote inclusivity.
+    </p>
+    <p>Join us on this journey to empower women and create a more equitable society.</p>
+
+    <b>Key Points</b>
+    <ul>
+      <li>Empowering women to take control of their lives</li>
+      <li>Promoting gender equality and inclusivity</li>
+      <li>Providing resources and opportunities for women to thrive</li>
+      <li>Creating a supportive community for women</li>
+    </ul>
+
+    <hr>
+
+    <h3>Benefits:</h3>
+
+    <b>1. Education:</b>
+    <ul>
+      <li>Access to Quality Education</li>
+      <li>Breaking the Cycle of Poverty</li>
+      <li>Promoting Gender Equality</li>
+    </ul>
+
+    <b>2. Safety:</b>
+    <ul>
+      <li>Creating Safe Spaces</li>
+      <li>Raising Awareness</li>
+      <li>Legal Protection & Rights</li>
+    </ul>
+
+    <b>3. Savardhan (Development):</b>
+    <ul>
+      <li>Economic Growth</li>
+      <li>Community Progress</li>
+      <li>Leadership and Participation</li>
+    </ul>
+
+    <hr>
+
+    <form action="user_dashboard.html" method="post">
+      <input type="submit" value="Back to Home">
+    </form>
+  </div>
+</body>
+</html>

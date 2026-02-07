@@ -1,0 +1,12 @@
+*.class
+*.log
+*.war
+*.jar
+*.sql
+node_modules/
+target/
+build/
+out/
+apache-tomcat/
+lib/
+bin/

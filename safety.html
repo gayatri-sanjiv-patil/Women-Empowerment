@@ -1,0 +1,174 @@
+<html>
+<head>
+  <title>Safety - Women Empowerment</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      min-height: 120vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 10px;
+
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      padding: 40px;
+      border-radius: 20px;
+      border: 2px solid #ff66b2;
+      box-shadow: 0 0 25px #ff33cc, 0 0 40px #ff99cc inset;
+      animation: glowPulse 4s infinite ease-in-out;
+      color: white;
+    }
+
+    @keyframes glowPulse {
+      0% { box-shadow: 0 0 20px #ff33cc, 0 0 30px #ff99cc inset; }
+      50% { box-shadow: 0 0 35px #ff33cc, 0 0 60px #ff99cc inset; }
+      100% { box-shadow: 0 0 20px #ff33cc, 0 0 30px #ff99cc inset; }
+    }
+
+    h1 {
+            text-align: center;
+      background: linear-gradient(to right, #ff66b2, #6f42c1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    form {
+      width: 100%;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      color: #ff99cc;
+      font-weight: 600;
+      font-size: 15px;
+      color: #ff66b2;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-top: 8px;
+      border: 1px solid #ff80bf;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: white;
+      font-size: 15px;
+      transition: border 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border: 1px solid #ffccdd;
+      box-shadow: 0 0 10px #ffb6d1;
+    }
+
+    button {
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+              color: white;
+              border: none;
+              padding: 12px 20px;
+              margin-top: 20px;
+              border-radius: 30px;
+              cursor: pointer;
+              width: 50%;
+              font-weight: bold;
+              margin-left: 200px;
+              font-size: 16px;
+              box-shadow: 0 0 15px #ff66cc;
+              transition: all 0.3s ease;
+              text-align: center;
+    }
+
+    button:hover {
+      background: white;
+            color: black;
+            box-shadow: 0 0 20px #ff69b4;
+    }
+
+    .tip-btn {
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+              color: white;
+              border: none;
+              padding: 12px 20px;
+              margin-top: 20px;
+              border-radius: 30px;
+              cursor: pointer;
+              width: 20vw;
+              display: flex;
+              font-weight: bold;
+              margin-left: 200px;
+              font-size: 16px;
+              box-shadow: 0 0 15px #ff66cc;
+              transition: all 0.3s ease;
+              align-items: center;
+              justify-content: center;
+              text-decoration: none;
+    }
+
+    .tip-btn:hover {
+      background: white;
+            color: black;
+            box-shadow: 0 0 20px #ff69b4;
+    }
+
+    @media screen and (max-width: 600px) {
+      .container {
+        padding: 25px;
+      }
+
+      h1 {
+        font-size: 24px;
+        text-align: center;
+      }
+
+      button, .tip-btn {
+        font-size: 15px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Safety Information Form</h1>
+
+    <form action="safety.jsp" method="POST">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+      <label for="emergencyName">Email:</label>
+      <input type="text" id="email" name="email" required>
+
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+
+      <label for="location">Current Location:</label>
+      <textarea id="location" name="location" rows="3" required placeholder="Street, City, Zip Code"></textarea>
+
+      <label for="emergencyName">Emergency Contact Name:</label>
+      <input type="text" id="emergencyName" name="emergencyName" required>
+
+      <label for="emergencyPhone">Emergency Contact Number:</label>
+      <input type="tel" id="emergencyPhone" name="emergencyPhone" required pattern="[0-9]{10}">
+
+      <button type="submit">Submit Information</button>
+
+      <a href="safety tips.html" class="tip-btn">Safety Tips</a>
+      </form>
+    </form>
+  </div>
+</body>
+</html>

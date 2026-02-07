@@ -1,0 +1,153 @@
+<html>
+<head>
+  <title>Feedback - Women Empowerment</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .feedback-box {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 20px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 0 25px #ff66b2;
+      color: white;
+    }
+
+    .feedback-box img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      box-shadow: 0 0 10px white;
+    }
+
+    .feedback-box h2 {
+       font-size: 24px;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #d63384, #6f42c1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background-color: #2a2a2a;
+      color: white;
+      outline: none;
+      box-shadow: 0 0 5px #ff66b2;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="email"]::placeholder,
+    textarea::placeholder {
+      color: #ccc;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      box-shadow: 0 0 10px #ff99cc;
+    }
+
+    .stars {
+  display: flex;
+  flex-direction: row-reverse; /* key line to reverse order visually */
+  justify-content: center;
+}
+
+.stars input[type="radio"] {
+  display: none;
+}
+
+.stars label {
+  font-size: 30px;
+  color: #444;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.stars label:hover,
+.stars label:hover ~ label {
+  color: #ff66b2;
+  text-shadow: 0 0 10px #ff99cc;
+}
+
+.stars input:checked ~ label {
+  color: #ff66b2;
+  text-shadow: 0 0 10px #ff99cc;
+}
+
+    input[type="submit"],
+    .back-btn {
+      background: linear-gradient(90deg, #9966ff, #ff66cc);
+              color: white;
+              border: none;
+              padding: 12px 20px;
+              margin-top: 20px;
+              border-radius: 30px;
+              cursor: pointer;
+              width: 100%;
+              font-weight: bold;
+              font-size: 16px;
+              box-shadow: 0 0 15px #ff66cc;
+              transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover,
+    .back-btn:hover {
+      background: white;
+            color: black;
+            box-shadow: 0 0 20px #ff69b4;
+    }
+
+    .back-btn {
+      display: inline-block;
+      width: 90%;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="feedback-box">
+    <img src="women.png" alt="Empowerment Icon">
+    <form action="feedback.jsp" method="post">
+      <h2>Feedback - Women Empowerment</h2>
+
+      <div class="stars">
+        <input type="radio" name="rating" id="star5" value="5" required>
+        <label for="star5">&#9733;</label>
+        <input type="radio" name="rating" id="star4" value="4">
+        <label for="star4">&#9733;</label>
+        <input type="radio" name="rating" id="star3" value="3">
+        <label for="star3">&#9733;</label>
+        <input type="radio" name="rating" id="star2" value="2">
+        <label for="star2">&#9733;</label>
+        <input type="radio" name="rating" id="star1" value="1">
+        <label for="star1">&#9733;</label>
+      </div>
+
+      <input type="text" name="name" placeholder="Your Name" required><br>
+      <input type="email" name="email" placeholder="Your Email" required><br>
+      <textarea name="message" rows="4" placeholder="Your Message"></textarea><br>
+
+      <input type="submit" value="Submit">
+    </form>
+
+    <a href="admin_dashboard.html" class="back-btn">Back to Dashboard</a>
+  </div>
+</body>
+</html>
